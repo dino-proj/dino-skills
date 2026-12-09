@@ -9,6 +9,7 @@ Open-source [Agent Skills](https://agentskills.io/) for coding agents (GitHub Co
 | Skill | Description |
 |---|---|
 | [doubao-seedream](skills/doubao-seedream/SKILL.md) | Generate, edit, or decompose images into layers with Volcengine Ark Doubao Seedream 5.0 Pro.<br>使用火山方舟 Doubao Seedream 5.0 Pro 生成、编辑图片，或将图片拆分为图层。 |
+| [doubao-seedance](skills/doubao-seedance/SKILL.md) | Generate, edit, or extend videos with synchronized audio using Volcengine Ark Doubao Seedance 2.5 / 2.0.<br>使用火山方舟 Doubao Seedance 2.5 / 2.0 生成、编辑或延长有声/无声视频。 |
 | [mimo-tts](skills/mimo-tts/SKILL.md) | Text to speech with Xiaomi MiMo-V2.5-TTS preset voices, style control, and English teaching read-aloud styles (standard / slow).<br>使用小米 MiMo-V2.5-TTS 预置音色进行语音合成，含英语教学标准/慢速朗读。 |
 | [minimax-music](skills/minimax-music/SKILL.md) | Generate songs and instrumental music with MiniMax music-3.0, write lyrics, and create covers.<br>使用 MiniMax music-3.0 生成歌曲与纯音乐、生成歌词以及翻唱。 |
 | [doubao-tts](skills/doubao-tts/SKILL.md) | Text to speech with Volcengine Doubao Speech Synthesis 2.0 (seed-tts-2.0) or cloned voices.<br>使用豆包语音合成大模型 2.0 将文本转为语音。 |
@@ -33,6 +34,22 @@ npx skills add dino-proj/dino-skills --skill doubao-seedream -g
 
 # Install globally for a specific agent
 npx skills add dino-proj/dino-skills --skill doubao-seedream -g -a github-copilot
+```
+
+</details>
+
+<details>
+<summary><b>doubao-seedance</b></summary>
+
+```bash
+# Install into the current project
+npx skills add dino-proj/dino-skills --skill doubao-seedance
+
+# Install globally
+npx skills add dino-proj/dino-skills --skill doubao-seedance -g
+
+# Install globally for a specific agent
+npx skills add dino-proj/dino-skills --skill doubao-seedance -g -a github-copilot
 ```
 
 </details>
@@ -107,7 +124,7 @@ Skills never ask for keys in chat. Each key is read from an environment variable
 
 | Key | Used by | Where to get it |
 |---|---|---|
-| `ARK_API_KEY` | doubao-seedream, doubao-tts, doubao-seed-audio | Volcengine console (one key for all Doubao skills) |
+| `ARK_API_KEY` | doubao-seedream, doubao-seedance, doubao-tts, doubao-seed-audio | Volcengine console (one key for all Doubao skills) |
 | `MIMO_API_KEY` | mimo-tts | Xiaomi MiMo open platform |
 | `MINIMAX_API_KEY` | minimax-music | MiniMax China platform, account with music API access |
 
